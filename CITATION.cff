@@ -4,6 +4,8 @@ title: "Code, data and results for: Label efficiency and cross-zone transfer of 
 authors:
   - family-names: CHAFIQ
     given-names: Tarik
+version: "1.0"
+doi: 10.5281/zenodo.25421303
 license: MIT
 date-released: 2026-12-19
 repository-code: "https://github.com/tarikchafiq/aef-drylands-benchmark"

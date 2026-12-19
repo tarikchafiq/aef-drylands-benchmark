@@ -54,4 +54,4 @@ The Earth Engine scripts reproduce the feature tables from public collections (G
 
 ## Citation
 
-See `CITATION.cff`, or the "Cite this repository" button on GitHub.
+Archived release: https://doi.org/10.5281/zenodo.25421303 (v1.0). See `CITATION.cff`, or the "Cite this repository" button on GitHub.
