@@ -2,8 +2,24 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite the article and this repository."
 title: "Code, data and results for: Label efficiency and cross-zone transfer of AlphaEarth satellite embeddings versus spectral indices for land-cover mapping in African drylands"
 authors:
-  - family-names: CHAFIQ
+  - family-names: Chafiq
     given-names: Tarik
+    affiliation: "LTI Laboratory, Faculty of Sciences Ben M'Sik, University Hassan II of Casablanca, B.P. 7955 Casablanca, Morocco"
+    orcid: "https://orcid.org/0000-0003-2182-081X"
+  - family-names: El Vilaly
+    given-names: Mohamed Abd Salam
+  - family-names: Bouslihim
+    given-names: Yassine
+    affiliation: "Institut National de la Recherche Agronomique"
+    orcid: "https://orcid.org/0000-0002-3666-1850"
+  - family-names: Azmi
+    given-names: Rida
+    affiliation: "Center of Urban Systems (CUS), University Mohammed VI Polytechnic (UM6P)"
+    orcid: "https://orcid.org/0000-0002-4903-176X"
+  - family-names: Kumar
+    given-names: Manoj
+    affiliation: "Centre of Excellence on Sustainable Land Management, Indian Council of Forestry Research and Education"
+    orcid: "https://orcid.org/0000-0003-2360-5451"
 version: "1.0"
 doi: 10.5281/zenodo.25421303
 license: MIT
