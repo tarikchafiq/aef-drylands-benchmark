@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Code, data and results for: Label efficiency and cross-zone transfer of AlphaEarth satellite embeddings versus spectral indices for land-cover mapping in African drylands"
+authors:
+  - family-names: CHAFIQ
+    given-names: Tarik
+license: MIT
+date-released: 2026-12-19
+repository-code: "https://github.com/tarikchafiq/aef-drylands-benchmark"
+keywords:
+  - AlphaEarth
+  - satellite embeddings
+  - Sentinel-2
+  - drylands
+  - land cover
+  - few-shot learning
+  - Google Earth Engine

@@ -1,0 +1,8 @@
+The data files in data/, results/ and figures/ of this repository are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+They are derived from the GLanCE training dataset (Stanimirova et al., 2023; CC BY 4.0;
+https://doi.org/10.34911/rdnt.x4xfh3) and from the AlphaEarth Foundations Satellite Embedding
+dataset, produced by Google and Google DeepMind (CC BY 4.0), together with Copernicus
+Sentinel-1 and Sentinel-2 data. Please cite these sources when reusing the data.

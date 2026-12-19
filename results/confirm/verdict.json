@@ -1,0 +1,26 @@
+{
+ "lc5": {
+  "budgets_tested": [
+   10,
+   20,
+   50
+  ],
+  "per_classifier": {
+   "lr": true,
+   "knn": true
+  },
+  "verdict": "confirmed"
+ },
+ "lc4": {
+  "budgets_tested": [
+   10,
+   20,
+   50
+  ],
+  "per_classifier": {
+   "lr": true,
+   "knn": true
+  },
+  "verdict": "confirmed"
+ }
+}

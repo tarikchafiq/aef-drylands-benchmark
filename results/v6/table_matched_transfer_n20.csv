@@ -1,0 +1,73 @@
+task,zone,clf,condition,baseline,gain,ci_low,ci_high
+lc4,arid,lr,cv,F1_IDX-ANN,0.03065741,-0.058423918,0.14552483
+lc4,arid,lr,sector,F1_IDX-ANN,0.09033573,0.007201509,0.1762623
+lc4,arid,lr,zone,F1_IDX-ANN,0.072876394,0.0006491408,0.15708078
+lc4,arid,lr,sector - zone,F1_IDX-ANN,0.017459333,-0.112387404,0.13897407
+lc4,arid,knn,cv,F3_S2-FULL,-0.012253225,-0.07814895,0.06733729
+lc4,arid,knn,sector,F3_S2-FULL,0.07849479,0.004431437,0.14298083
+lc4,arid,knn,zone,F3_S2-FULL,0.05668485,-0.031316064,0.14053217
+lc4,arid,knn,sector - zone,F3_S2-FULL,0.021809936,-0.04909622,0.08732597
+lc4,hyperarid,lr,cv,F3_S2-FULL,0.055212617,-0.028627632,0.13473582
+lc4,hyperarid,lr,sector,F3_S2-FULL,0.05233726,-0.015588747,0.120159745
+lc4,hyperarid,lr,zone,F3_S2-FULL,-0.037110448,-0.10579257,0.017801378
+lc4,hyperarid,lr,sector - zone,F3_S2-FULL,0.08944771,0.0074328743,0.19594371
+lc4,hyperarid,knn,cv,F3_S2-FULL,0.0049373507,-0.08029222,0.089075536
+lc4,hyperarid,knn,sector,F3_S2-FULL,-0.024557382,-0.08597192,0.040671106
+lc4,hyperarid,knn,zone,F3_S2-FULL,0.0056043863,-0.054908462,0.06527839
+lc4,hyperarid,knn,sector - zone,F3_S2-FULL,-0.030161768,-0.10706857,0.052127805
+lc4,semiarid_dry_subhumid,lr,cv,F1_IDX-ANN,0.015568376,-0.0562723,0.11128753
+lc4,semiarid_dry_subhumid,lr,sector,F1_IDX-ANN,0.08934498,0.019927965,0.16328745
+lc4,semiarid_dry_subhumid,lr,zone,F1_IDX-ANN,-0.022559047,-0.107879214,0.1313668
+lc4,semiarid_dry_subhumid,lr,sector - zone,F1_IDX-ANN,0.111904025,-0.033240322,0.19893134
+lc4,semiarid_dry_subhumid,knn,cv,F1_IDX-ANN,0.120333135,0.05770788,0.17754969
+lc4,semiarid_dry_subhumid,knn,sector,F1_IDX-ANN,0.115645945,0.047339533,0.17913769
+lc4,semiarid_dry_subhumid,knn,zone,F1_IDX-ANN,0.02118954,-0.06860361,0.12586474
+lc4,semiarid_dry_subhumid,knn,sector - zone,F1_IDX-ANN,0.094456404,-0.01866223,0.19422099
+bare,arid,lr,cv,F1_IDX-ANN,0.025189638,-0.008881083,0.0591974
+bare,arid,lr,sector,F1_IDX-ANN,0.020852804,-0.012100158,0.05717871
+bare,arid,lr,zone,F1_IDX-ANN,-0.002354622,-0.038703233,0.035045188
+bare,arid,lr,sector - zone,F1_IDX-ANN,0.023207426,-0.0063870503,0.05416289
+bare,arid,knn,cv,F1_IDX-ANN,0.026732862,-0.0014543772,0.05607268
+bare,arid,knn,sector,F1_IDX-ANN,0.047896564,0.016300198,0.081018105
+bare,arid,knn,zone,F1_IDX-ANN,0.020734787,-0.009436113,0.05354563
+bare,arid,knn,sector - zone,F1_IDX-ANN,0.027161777,0.0034987002,0.05431518
+bare,hyperarid,lr,cv,F1_IDX-ANN,0.0067549944,-0.035775524,0.045293212
+bare,hyperarid,lr,sector,F1_IDX-ANN,-0.0065948963,-0.047840968,0.032144573
+bare,hyperarid,lr,zone,F1_IDX-ANN,-0.040079057,-0.08776581,-0.0009077087
+bare,hyperarid,lr,sector - zone,F1_IDX-ANN,0.03348416,-0.002774644,0.07391026
+bare,hyperarid,knn,cv,F2_IDX-TS,0.0019637346,-0.038584203,0.038423948
+bare,hyperarid,knn,sector,F2_IDX-TS,-0.013835669,-0.04973987,0.021558674
+bare,hyperarid,knn,zone,F2_IDX-TS,-0.041599154,-0.089807875,-0.0007310018
+bare,hyperarid,knn,sector - zone,F2_IDX-TS,0.027763486,-0.0072913156,0.065365285
+bare,semiarid_dry_subhumid,lr,cv,F1_IDX-ANN,-0.031666994,-0.16312289,0.08629219
+bare,semiarid_dry_subhumid,lr,sector,F1_IDX-ANN,0.03810674,-0.079949744,0.14192767
+bare,semiarid_dry_subhumid,lr,zone,F1_IDX-ANN,-0.017112613,-0.16816525,0.12510785
+bare,semiarid_dry_subhumid,lr,sector - zone,F1_IDX-ANN,0.055219352,-0.059548236,0.16399392
+bare,semiarid_dry_subhumid,knn,cv,F1_IDX-ANN,0.07704735,-0.029405326,0.18327518
+bare,semiarid_dry_subhumid,knn,sector,F1_IDX-ANN,0.09111202,-0.032777146,0.24083248
+bare,semiarid_dry_subhumid,knn,zone,F1_IDX-ANN,0.058238864,-0.067291856,0.20432684
+bare,semiarid_dry_subhumid,knn,sector - zone,F1_IDX-ANN,0.032873154,-0.05059222,0.123034105
+lc5,arid,lr,cv,F3_S2-FULL,0.099096,0.05353847,0.14534183
+lc5,arid,lr,sector,F3_S2-FULL,0.08198148,0.012353997,0.15070786
+lc5,arid,lr,zone,F3_S2-FULL,0.10436064,0.054899592,0.15812282
+lc5,arid,lr,sector - zone,F3_S2-FULL,-0.02237916,-0.11668578,0.06533523
+lc5,arid,knn,cv,F3_S2-FULL,0.054043055,0.002677159,0.119962275
+lc5,arid,knn,sector,F3_S2-FULL,0.12212062,0.04982137,0.17246006
+lc5,arid,knn,zone,F3_S2-FULL,0.09973115,0.040799275,0.16455986
+lc5,arid,knn,sector - zone,F3_S2-FULL,0.022389472,-0.062258936,0.07238509
+lc5,hyperarid,lr,cv,F3_S2-FULL,0.08090818,0.03390642,0.14131954
+lc5,hyperarid,lr,sector,F3_S2-FULL,0.05012971,-0.010598877,0.1033918
+lc5,hyperarid,lr,zone,F3_S2-FULL,0.029249668,-0.019531595,0.0811014
+lc5,hyperarid,lr,sector - zone,F3_S2-FULL,0.020880044,-0.046387143,0.08242468
+lc5,hyperarid,knn,cv,F3_S2-FULL,0.041211486,-0.034417897,0.12483248
+lc5,hyperarid,knn,sector,F3_S2-FULL,0.036232233,-0.03720437,0.10554396
+lc5,hyperarid,knn,zone,F3_S2-FULL,0.03259641,-0.03458886,0.09687544
+lc5,hyperarid,knn,sector - zone,F3_S2-FULL,0.0036358237,-0.07198895,0.07282667
+lc5,semiarid_dry_subhumid,lr,cv,F1_IDX-ANN,0.13225704,0.02280667,0.238062
+lc5,semiarid_dry_subhumid,lr,sector,F1_IDX-ANN,0.17886567,0.07243355,0.28393453
+lc5,semiarid_dry_subhumid,lr,zone,F1_IDX-ANN,0.11189702,0.0017204374,0.21565364
+lc5,semiarid_dry_subhumid,lr,sector - zone,F1_IDX-ANN,0.06696865,-0.036343973,0.13191402
+lc5,semiarid_dry_subhumid,knn,cv,F3_S2-FULL,0.21374887,0.11061965,0.2746217
+lc5,semiarid_dry_subhumid,knn,sector,F3_S2-FULL,0.20547137,0.09081424,0.26492536
+lc5,semiarid_dry_subhumid,knn,zone,F3_S2-FULL,0.08275804,-0.004989804,0.17229177
+lc5,semiarid_dry_subhumid,knn,sector - zone,F3_S2-FULL,0.12271333,0.028961081,0.19133247

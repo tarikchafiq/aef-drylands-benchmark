@@ -1,0 +1,34 @@
+check,task,F4_minus_best,F4_minus_F6
+"Main analysis, zone-level scores (0 km buffer)",lc4,0.10125028700417393,0.06355777719723221
+"Main analysis, zone-level scores (0 km buffer)",bare,0.0023041318082372975,0.013929940146516051
+"Main analysis, zone-level scores (0 km buffer)",lc5,0.11254149770454791,0.0629452608151202
+"Main analysis, whole-fold scores",lc4,0.083457477988366,0.06803042346645427
+"Main analysis, whole-fold scores",bare,0.018370554882929158,0.02210034965480301
+"Main analysis, whole-fold scores",lc5,0.11199599624209744,0.0777383578705707
+Buffer 25 km (zone-level scores),lc4,0.07406145049154755,0.05377001462505959
+Buffer 25 km (zone-level scores),bare,0.0060887048631833585,0.021085151450675688
+Buffer 25 km (zone-level scores),lc5,0.12457110620169054,0.06616446301174872
+Buffer 50 km (zone-level scores),lc4,0.059725518476715866,0.0464165867627685
+Buffer 50 km (zone-level scores),bare,-0.00811943119018077,0.022424648000512026
+Buffer 50 km (zone-level scores),lc5,0.113907841931433,0.0644742103310747
+Buffer 100 km (zone-level scores),lc4,0.04430539123582872,0.03767305474027438
+Buffer 100 km (zone-level scores),bare,-0.01686798472879436,0.0038746516444368995
+Buffer 100 km (zone-level scores),lc5,0.08314049363852627,0.05001395996383429
+"Complete-season units only (2,342)",lc4,0.06421965575462141,0.04975820315217616
+"Complete-season units only (2,342)",bare,0.008829964323280648,-0.000375880985848176
+"Complete-season units only (2,342)",lc5,0.10934561213239335,0.07437445310546376
+F6 with gaps filled from adjacent quarters,bare,,0.016781770131586216
+F6 with gaps filled from adjacent quarters,lc4,,0.05051386359019128
+F6 with gaps filled from adjacent quarters,lc5,,0.07018827102517167
+Renormalised embeddings: F4 renormalised − F4,bare,0.0004183050777881725,
+Renormalised embeddings: F4 renormalised − F4,lc4,0.0009857290684381903,
+Renormalised embeddings: F4 renormalised − F4,lc5,0.0013945843965524896,
+"Tuned logistic regression (zone-level, 10 repetitions)",bare,0.010844106260105457,0.010207939380128539
+"Tuned logistic regression (zone-level, 10 repetitions)",lc4,0.08239052877677966,0.06916596244102435
+"Tuned logistic regression (zone-level, 10 repetitions)",lc5,0.12955235589460434,0.06662110249048503
+"Tuned k-nearest neighbours (zone-level, 10 repetitions)",bare,0.02885574567892546,0.02267999581034874
+"Tuned k-nearest neighbours (zone-level, 10 repetitions)",lc4,0.08913781349600158,0.0668198541235725
+"Tuned k-nearest neighbours (zone-level, 10 repetitions)",lc5,0.12234308152428852,0.08811121630772079
+"Gradient boosting (zone-level, 10 repetitions)",bare,-0.0067120918141733155,-0.011700406986160261
+"Gradient boosting (zone-level, 10 repetitions)",lc4,0.0549164997378756,0.026575280537832202
+"Gradient boosting (zone-level, 10 repetitions)",lc5,0.09372470696098623,0.061777193929971164

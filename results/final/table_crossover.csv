@@ -1,0 +1,37 @@
+task,clf,contrast,budgets_AEF_significantly_better,first_budget_not_significant
+bare,knn,F4_AEF - F1_IDX-ANN,[],2.0
+bare,knn,F4_AEF - F2_IDX-TS,[],2.0
+bare,knn,F4_AEF - F3_S2-FULL,[],2.0
+bare,knn,F4_AEF - F5_AEF+IDX,[],2.0
+bare,lr,F4_AEF - F1_IDX-ANN,[],2.0
+bare,lr,F4_AEF - F2_IDX-TS,[],2.0
+bare,lr,F4_AEF - F3_S2-FULL,[],2.0
+bare,lr,F4_AEF - F5_AEF+IDX,[],2.0
+bare,rf,F4_AEF - F1_IDX-ANN,[],2.0
+bare,rf,F4_AEF - F2_IDX-TS,[],2.0
+bare,rf,F4_AEF - F3_S2-FULL,[],2.0
+bare,rf,F4_AEF - F5_AEF+IDX,[],2.0
+lc4,knn,F4_AEF - F1_IDX-ANN,"[2, 5, 10, 20, 50]",
+lc4,knn,F4_AEF - F2_IDX-TS,"[10, 20, 50]",2.0
+lc4,knn,F4_AEF - F3_S2-FULL,"[2, 5, 10, 20, 50]",
+lc4,knn,F4_AEF - F5_AEF+IDX,[],2.0
+lc4,lr,F4_AEF - F1_IDX-ANN,"[5, 10, 20, 50]",2.0
+lc4,lr,F4_AEF - F2_IDX-TS,"[5, 10, 20, 50]",2.0
+lc4,lr,F4_AEF - F3_S2-FULL,"[2, 5, 10, 20, 50]",
+lc4,lr,F4_AEF - F5_AEF+IDX,[],2.0
+lc4,rf,F4_AEF - F1_IDX-ANN,"[5, 10, 20, 50]",2.0
+lc4,rf,F4_AEF - F2_IDX-TS,"[5, 10, 20, 50]",2.0
+lc4,rf,F4_AEF - F3_S2-FULL,"[10, 20, 50]",2.0
+lc4,rf,F4_AEF - F5_AEF+IDX,[],2.0
+lc5,knn,F4_AEF - F1_IDX-ANN,"[2, 5, 10, 20, 50]",
+lc5,knn,F4_AEF - F2_IDX-TS,"[2, 5, 10, 20, 50]",
+lc5,knn,F4_AEF - F3_S2-FULL,"[2, 5, 10, 20, 50]",
+lc5,knn,F4_AEF - F5_AEF+IDX,[],2.0
+lc5,lr,F4_AEF - F1_IDX-ANN,"[2, 5, 10, 20, 50]",
+lc5,lr,F4_AEF - F2_IDX-TS,"[2, 5, 10, 20, 50]",
+lc5,lr,F4_AEF - F3_S2-FULL,"[2, 5, 10, 20, 50]",
+lc5,lr,F4_AEF - F5_AEF+IDX,[],2.0
+lc5,rf,F4_AEF - F1_IDX-ANN,"[2, 5, 10, 20, 50]",
+lc5,rf,F4_AEF - F2_IDX-TS,"[2, 5, 10, 20, 50]",
+lc5,rf,F4_AEF - F3_S2-FULL,"[2, 5, 10, 20, 50]",
+lc5,rf,F4_AEF - F5_AEF+IDX,[],2.0

@@ -1,0 +1,32 @@
+{
+ "units_extracted": 1418,
+ "units_dropped_missing": 0,
+ "budgets_kept": {
+  "bare": [
+   2,
+   5,
+   10,
+   20,
+   50
+  ],
+  "lc4": [
+   2,
+   5,
+   10,
+   20,
+   50
+  ],
+  "lc5": [
+   2,
+   5,
+   10,
+   20,
+   50
+  ]
+ },
+ "units_by_task": {
+  "bare": 1337,
+  "lc4": 1337,
+  "lc5": 1418
+ }
+}
