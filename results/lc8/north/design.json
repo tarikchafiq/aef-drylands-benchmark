@@ -1,0 +1,21 @@
+{
+ "units": 2819,
+ "dropped": 0,
+ "class_counts": {
+  "soil": 110,
+  "rock": 421,
+  "sand": 988,
+  "trees": 113,
+  "shrub": 141,
+  "grassland": 361,
+  "agriculture": 513,
+  "developed": 172
+ },
+ "budgets_kept": [
+  2,
+  5,
+  10,
+  20,
+  50
+ ]
+}
